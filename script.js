@@ -477,6 +477,20 @@ document.addEventListener("DOMContentLoaded", function() {
                 "Reading comprehension: business correspondence, analytical texts",
                 "Professional English for international technical communication"
             ]
+        },
+        "claude-dev-foundations": {
+            title: "Claude Developer Foundations",
+            description: "Official certification from Anthropic validating foundational proficiency in developing applications with Claude AI. Covers the Messages API, prompt engineering best practices, tool use, and responsible AI principles — equipping developers to build reliable, production-ready AI-powered applications.",
+            image: { src: "images/claude-devF.png" },
+            certImage: { src: "images/claude-devF_cert.png" },
+            date: "November 2026",
+            issuer: "Anthropic",
+            bullets: [
+                "Claude Messages API: request structure, roles, and response handling",
+                "Prompt engineering: system prompts, chain-of-thought, and few-shot techniques",
+                "Tool use and function calling for agentic application patterns",
+                "Responsible AI: safety guidelines, content policies, and ethical deployment"
+            ]
         }
     };
 
@@ -834,7 +848,7 @@ document.addEventListener("DOMContentLoaded", function() {
     // ── Boot all showcases ──────────────────
     initShowcase('projects-showcase',   renderProjectPane,       'field-service-nlp');
     initShowcase('experience-showcase', renderExperiencePane,    'icpep');
-    initShowcase('cert-showcase',       renderCertificationPane, 'aws-ai-practitioner');
+    initShowcase('cert-showcase',       renderCertificationPane, 'claude-dev-foundations');
 
     // ─────────────────────────────────────────────
     // Academic Works Data & Renderer
