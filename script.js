@@ -491,6 +491,21 @@ document.addEventListener("DOMContentLoaded", function() {
                 "Tool use and function calling for agentic application patterns",
                 "Responsible AI: safety guidelines, content policies, and ethical deployment"
             ]
+        },
+        "claude-associate-foundations": {
+            title: "Claude Certified Associate — Foundations",
+            description: "Official certification from Anthropic validating proficiency in applying Claude effectively across analysis, productivity, and operational workflows. Covers output evaluation and validation, model selection, Claude Projects and Artifacts, structured prompting, and responsible AI governance. Issued December 5, 2026 — valid through December 5, 2027.",
+            image: { src: "images/claude-aoF.png" },
+            certImage: { src: "images/claude-aoF_cert.png" },
+            verifyUrl: "https://www.credly.com/badges/4e8b9fcc-cf8a-4dbb-8b57-238d3c528ddc",
+            date: "December 2026",
+            issuer: "Anthropic",
+            bullets: [
+                "Output evaluation & validation: verifying accuracy, completeness, and identifying hallucinations",
+                "Workflow integration: designing AI-augmented processes with Claude Chat, Projects, and Artifacts",
+                "Prompting & model selection: choosing across Haiku, Sonnet, and Opus for task fit",
+                "Governance & responsible use: data privacy, risk mitigation, and compliance safeguards"
+            ]
         }
     };
 
@@ -848,241 +863,7 @@ document.addEventListener("DOMContentLoaded", function() {
     // ── Boot all showcases ──────────────────
     initShowcase('projects-showcase',   renderProjectPane,       'field-service-nlp');
     initShowcase('experience-showcase', renderExperiencePane,    'icpep');
-    initShowcase('cert-showcase',       renderCertificationPane, 'claude-dev-foundations');
-
-    // ─────────────────────────────────────────────
-    // Academic Works Data & Renderer
-    // ─────────────────────────────────────────────
-
-    const academicDetails = {
-        "cpe-c405": {
-            course: "CPE C405 | Emerging Technologies",
-            title: "Emerging Technologies",
-            artifacts: [
-                {
-                    id: "c405-artifact1",
-                    label: "Artifact 1",
-                    title: "Compilation of AWS Lab Activities & Prelim Project",
-                    description: `This compilation brings together the performance tasks, lab activities, and prelim class project I completed in CPE C405 – Emerging Technologies. Together they cover the AWS Cloud from core concepts to a real-world business case.
-<ul class="pane-bullets" style="margin-top:0.75rem;">
-  <li><strong>PTF1 – Pay-As-You-Go Pricing:</strong> Explained the pay-as-you-go model using an e-commerce sale spike. AWS Auto Scaling handles the 72-hour surge for about ₱15,345 in OpEx, compared with about ₱1.42M for traditional hardware (CapEx plus first-month OpEx).</li>
-  <li><strong>PTF2 – AWS Pricing Calculator:</strong> Estimated costs for two service groups (EC2 and S3) to see how reservation terms, payment options, and regions affect price. Ohio was cheaper than London, and All Upfront was cheaper than Partial Upfront. Also estimated VPC, SQS, Athena, and Lambda for a Scenario 3 workload in Europe (Ireland).</li>
-  <li><strong>Support Plan Scavenger Hunt:</strong> Recommended the Business Support Plan for a software development company across Europe and the US, based on its 24/7 support, response-time SLAs, and Trusted Advisor access.</li>
-  <li><strong>Lab 1 – IAM Synthesis:</strong> Tested the permissions of three users (S3-Support, EC2-Support, EC2-Admin) and compared attaching policies to users, groups, and resources.</li>
-  <li><strong>Lab 4 – Working with EBS:</strong> Created an EBS volume, attached it to an EC2 instance, and took a snapshot (graded 100/100).</li>
-  <li><strong>Lab 5 – Debrief (RDS):</strong> Covered DB subnet groups across Availability Zones, database setup steps, EC2-hosted versus RDS databases, and on-premises versus cloud deployment. The group also produced a VPC architecture diagram with public and private subnets, NAT gateways, and RDS.</li>
-  <li><strong>Prelim Project – Rethink Safety:</strong> A case study of a Filipino EHS software company already running on AWS. Includes a company profile, needs assessment, pricing estimate of the current architecture, a proposed deployment (public cloud, EC2 Auto Scaling across AZs, AWS Organizations with OUs and SCPs, and the Business Support Plan), and a 3-year TCO model.</li>
-</ul>`,
-                    outcomes: [
-                        "<strong>CLO1 – Significant knowledge of cloud concepts, AWS platform, pricing, security, and shared responsibility model:</strong> PTF1 and PTF2 (pricing models, reservations, regions); Support Plan Hunt (support tiers); Lab 1 (IAM and access control); Lab 5 (RDS vs. EC2 shared responsibility, on-premises vs. cloud comparison)",
-                        "<strong>CLO2 – Applied cloud concepts and technologies through simulated exercises, use cases, and lab work:</strong> Lab 1 (IAM), Lab 4 (EBS), Lab 5 (RDS, VPC, subnets); pricing calculator estimates for EC2, S3, VPC, SQS, Athena, and Lambda; support plan scenario",
-                        "<strong>CLO3 – Developed a cloud computing architecture for a real business case:</strong> Prelim Project (Rethink Safety) — Auto Scaling across AZs, AWS Organizations with OUs and SCPs, support plan recommendation, pricing calculator estimate, 3-year TCO model, and VPC architecture diagram"
-                    ],
-                    reflection: "Before this course, I thought of \"the cloud\" as just renting someone else's server. Working through these activities showed me it is a different way of paying for and managing IT. In PTF1 the cost gap between idle hardware and pay-per-use made the benefit concrete, and the pricing calculator showed that small choices — such as region, reservation length, and payment option — noticeably change the bill.\n\nThe labs taught me that security and architecture decisions matter as much as cost. IAM showed me that a user can only do what a policy explicitly allows, and that groups make permissions much easier to manage than per-user policies. Lab 5 showed me why RDS needs subnets in at least two AZs, and why a managed database trades some control for far less operational work than running a database on EC2.\n\nThe Rethink Safety project tied everything together. It was my first time analyzing a real company's setup, including its governance gap of running Dev, Test, and Prod in one account. Proposing AWS Organizations, Auto Scaling, and a fitting support plan showed me that good cloud design means balancing cost, reliability, and security against the client's needs. Working in a group also taught me to split the research, pricing, and documentation. Next time I would validate cost assumptions earlier and explore more automation, such as infrastructure as code.",
-                    buttons: [
-                        { label: "Compiled Activities (PDF)", url: "learning artifacts/CPE C405/compilations.pdf", isExternal: true },
-                        { label: "Prelim Project — Rethink Safety (PDF)", url: "learning artifacts/CPE C405/Emergingers_RethinkSafety.pdf", isExternal: true }
-                    ]
-                },
-                {
-                    id: "c405-artifact2",
-                    label: "Artifact 2",
-                    title: "Certificates of Completion — AWS Cloud Practitioner & Cloud Foundations",
-                    description: "This artifact comprises two credentials earned as direct outcomes of CPE C405: the AWS Certified Cloud Practitioner industry certification and the AWS Academy Cloud Foundations completion certificate. Together they validate end-to-end understanding of cloud computing concepts — from core AWS services and global infrastructure to security, billing, and architecture best practices — at both an academic training level and an industry-recognized standard.",
-                    outcomes: [
-                        "CLO1 — Demonstrated significant knowledge of core cloud computing concepts, AWS platform architecture, services, pricing, and the shared responsibility security model",
-                        "CLO2 — Applied cloud concepts through hands-on AWS lab exercises and simulated use cases covering compute, storage, networking, and database services",
-                        "CLO3 — Developed a cloud computing architecture aligned to a specific project or business case, integrating appropriate AWS service selections"
-                    ],
-                    reflection: "Preparing for the Cloud Practitioner exam pushed me to consolidate everything covered in the labs into a coherent mental model of how AWS services fit together. The hardest part was memorizing the pricing and support tiers, but working through practice scenarios made it click. Having both the Academy completion certificate and the industry certification side by side feels like a solid proof point that the coursework translated into real, verifiable skill.",
-                    gallery: [
-                        { src: "images/aws_cloud practitioner.png",   alt: "AWS Certified Cloud Practitioner Certificate",         caption: "AWS Certified Cloud Practitioner — Certificate" },
-                        { src: "images/aws-cloud-practitioner-badge.png", alt: "AWS Certified Cloud Practitioner Badge",           caption: "AWS Certified Cloud Practitioner — Badge" },
-                        { src: "images/aws_cloud foundations.png",    alt: "AWS Academy Cloud Foundations Completion Certificate", caption: "AWS Academy Cloud Foundations — Certificate" },
-                        { src: "images/aws-cloud-foundations-badge.png",  alt: "AWS Academy Cloud Foundations Badge",             caption: "AWS Academy Cloud Foundations — Badge" }
-                    ],
-                    buttons: [
-                        { label: "Verify Cloud Practitioner", url: "https://aws.amazon.com/verification", isExternal: true }
-                    ]
-                }
-            ]
-        },
-        "cpe-c314": {
-            course: "CPE C314 | Artificial Intelligence 2",
-            title: "Artificial Intelligence 2",
-            artifacts: [
-                {
-                    id: "c314-artifact1",
-                    label: "Artifact 1",
-                    title: "Compilation of AI 2 Lab Activities & Prelim Project",
-                    description: `This compilation covers the lab activities and performance tasks I completed in CPE C314 – Artificial Intelligence 2. It starts with classical machine learning and moves through the NLP pipeline to a retrieval-based chatbot.
-<ul class="pane-bullets" style="margin-top:0.75rem;">
-  <li><strong>Lab 1.1 – Linear Regression:</strong> Predicted California median house value using the housing dataset. Steps: correlation analysis, imputation, MinMax scaling, 70/30 split, and evaluation. The model reached R² ≈ 0.63 and MAE ≈ $51K.</li>
-  <li><strong>PTS2 – Linear Regression with Feature Selection:</strong> Rebuilt the housing model and compared it against Recursive Feature Elimination (R² 0.505, 4 features) and PCA (R² 0.531, 4 components). Both reduced models performed slightly worse than the full model.</li>
-  <li><strong>Lab 1 – NLP Regex:</strong> Used regular expressions for text preprocessing: lowercasing, removing punctuation/numbers/emojis, extracting URLs/emails/hashtags, and stopword removal. Challenge tasks included a paragraph-cleaning exercise and a spam/ham email preprocessing pipeline.</li>
-  <li><strong>Lab 2.1 – AWS NLP (SageMaker):</strong> Trained a SageMaker LinearLearner to detect negative reviews on a 70,000-review dataset. Covered stopword removal, stemming, a pipeline with ColumnTransformer, endpoint deployment, and prediction testing.</li>
-  <li><strong>Lab 5 – Bag of Words and TF-IDF</strong> (with Villarde): Applied TF-IDF to a 30-sentence Taglish dataset using custom Tagalog and English stopwords. Includes a weight table, heatmap, and word cloud.</li>
-  <li><strong>Lab 6 – Sentiment Analysis:</strong> Compared VADER's rule-based analyzer with TF-IDF classifiers (Naive Bayes, Logistic Regression, Linear SVM) on customer reviews. Includes a user-input classifier, sentiment counts, and visualizations.</li>
-  <li><strong>Lab 8 – Chatbots:</strong> Built rule-based (NLTK), retrieval-based (TF-IDF with cosine similarity), and ML-based (intent classifier and MLP) chatbots. Then built a context-based document-requests chatbot with an ipywidgets UI.</li>
-  <li><strong>PT3 – NLP Pipeline</strong> (with Villarde): Built a full Taglish pipeline with language identification, tokenization, stemming, lemmatization, a custom stopword corpus (218 words), and hybrid POS tagging. Includes a pipeline diagram. The 30 sentences had 226 English, 216 Tagalog, and 8 Taglish words.</li>
-  <li><strong>Lab 9 – RAG Chatbot and NER:</strong> Built a scam-aware RAG chatbot over Philippine anti-scam and cyber-law documents using MiniLM embeddings, flan-t5, page-level citations, and out-of-scope refusal. Scored 100% top-1 and top-3 retrieval on 12 in-scope questions and correctly refused 5/5 out-of-scope ones. Mean end-to-end latency ≈ 4.5 seconds. Includes a chunk-size ablation and links to a custom NER model.</li>
-</ul>`,
-                    outcomes: [
-                        "<strong>CLO1 – Significant understanding of ML, neural networks, computer vision, and NLP concepts:</strong> Lab 1.1 and PTS2 (regression, feature selection, PCA); Lab 1 and PT3 (NLP preprocessing, stemming, lemmatization, POS tagging); Lab 5 (BoW and TF-IDF); Lab 6 (lexicon-based vs. ML sentiment); Lab 8 (cosine similarity, MLP neural network)",
-                        "<strong>CLO2 – Applied appropriate AI tools and algorithms to solve real-world cases:</strong> Lab 2.1 (SageMaker LinearLearner for review classification); Lab 6 (customer review sentiment); Lab 8 (customer-service and document-request chatbots); Lab 1.1 and PTS2 (house price prediction)",
-                        "<strong>CLO3 – Developed a research project applying an AI domain to real-world cases:</strong> Lab 9 (scam-aware RAG chatbot and NER for Philippine anti-scam laws, with evaluation, ablation, and failure analysis); PT3 and Lab 5 (original Taglish dataset and pipeline built for code-switched Filipino text)"
-                    ],
-                    reflection: "This course took me from \"AI as a black box\" to understanding how the pieces work and when to use each one. The regression labs showed me that a model is only as good as its features. Dropping features with RFE and PCA made performance worse, not better, which taught me that simplification has a cost and that I should check results instead of assuming.\n\nThe NLP labs were where I learned the most. Preprocessing decisions — like keeping negations such as \"not\" as stopwords — directly changed whether a sentiment model could work. Working on Taglish in Lab 5 and PT3 showed me that off-the-shelf tools such as NLTK and VADER are built for English. I had to write custom stopwords and rule-based Tagalog tagging, which also showed me how many gaps Filipino NLP still has.\n\nLab 9 combined everything. Building a RAG chatbot taught me that good retrieval does not guarantee good answers: my retrieval accuracy was 100%, but the small flan-t5 generator still gave thin answers. I also learned to design for failure by making the bot refuse out-of-scope questions, and to evaluate properly with metrics, latency, ablation, and manual grading. Next time I would use a stronger generator, a reranker, and section-aware chunking, and I would test more Taglish queries.",
-                    buttons: [
-                        { label: "View Notebooks on GitHub", url: "https://github.com/rayangubat/cpe-c314-artificial-intelligence-2", isExternal: true }
-                    ]
-                },
-                {
-                    id: "c314-artifact2",
-                    label: "Artifact 2",
-                    title: "IEEE Journal Project Documentation",
-                    description: "An IEEE-format research paper documenting the design of an NLP pipeline that converts handwritten field service reports into structured CRM records for Scientific Biotech Specialties, Inc. (SBSI). The system addresses the \"double handling\" bottleneck where Field Service Engineers write reports by hand then manually re-enter them into Bitrix — introducing transcription errors and delays. The proposed pipeline chains a TrOCR front-end for handwriting recognition with CRF-based and fine-tuned RoBERTa models for information extraction and text classification, outputting structured, human-reviewable Bitrix-ready records. A prototype was built using PaddleOCR and pilot-tested on 20 service reports, achieving a mean review time of ~7 minutes per record.",
-                    outcomes: [
-                        "CLO1 — Demonstrated significant understanding of NLP, neural networks, and transformer architectures (BERT, RoBERTa, TrOCR) through literature review and methodology design for a real-world IE task",
-                        "CLO2 — Applied appropriate AI tools and algorithms — CRF sequence labeling, TF-IDF + Logistic Regression baseline, Hugging Face Transformers, PaddleOCR — to solve a real industrial record-entry problem",
-                        "CLO3 — Developed a research project applying NLP to a real-world case: automating field service report structuring for a diagnostics equipment company, with pilot evaluation on 20 collected reports"
-                    ],
-                    reflection: "Writing in IEEE format forced a level of precision I wasn't used to — every claim had to be traceable to a source or a measured result. The hardest part was honestly scoping the evaluation: the full CRF vs. transformer model comparison was designed but not completed within the semester, so we had to frame the pilot OCR results carefully. That tension between what was planned and what was implemented taught me more about research integrity than any lecture did.",
-                    buttons: [
-                        { label: "View Documentation (PDF)", url: "learning artifacts/CPE C314/NLP_Final Project_Documentation_GUBAT, MANALO, VILLARDE.pdf", isExternal: true }
-                    ]
-                },
-                {
-                    id: "c314-artifact3",
-                    label: "Artifact 3",
-                    title: "Demo Video — Working Project",
-                    description: "A demonstration of the prototype NLP pipeline built for CPE C314. The system accepts a photo of a handwritten field service report, runs it through PaddleOCR to generate a draft, then presents a structured review interface where a human operator can correct and confirm each extracted field before the record is saved. A rule-based chatbot allows querying and summarizing saved records, mirroring a Bitrix record-creation workflow locally. Pilot evaluation across 20 reports showed the OCR draft provided a usable starting point, with checkbox-derived fields (job type, status after service) achieving up to 65% exact agreement and narrative fields requiring more manual correction.",
-                    outcomes: [
-                        "CLO1 — Demonstrated understanding of computer vision and NLP integration by combining OCR (PaddleOCR/TrOCR), field extraction, and text classification in a single end-to-end pipeline",
-                        "CLO2 — Applied AI tools to a real-world scenario: OCR noise measurement (59.1% macro-average CER), human-in-the-loop review interface, and rule-based chatbot for record querying",
-                        "CLO3 — Developed and pilot-tested a working AI system applied to an industrial use case, with quantitative evaluation on 20 field service reports collected from SBSI"
-                    ],
-                    reflection: "Seeing the pipeline run on actual handwritten reports made every abstract NLP concept tangible. The OCR results were humbling — 89.5% word error rate on raw output — but that's exactly what made the human-in-the-loop design make sense. Building the review interface shifted my thinking from 'can the model get it right?' to 'how do we make correction fast and trustworthy?' That's a more useful question for real deployments.",
-                    buttons: [
-                        { label: "Open in Google Drive", url: "https://drive.google.com/file/d/19lZACVgllcSplsltyS9aP0iq_dRRMmOw/view?usp=sharing", isExternal: true }
-                    ],
-                    videoEmbed: "https://drive.google.com/file/d/19lZACVgllcSplsltyS9aP0iq_dRRMmOw/preview"
-                }
-            ]
-        }
-    };
-
-    function renderAcademicPane(courseId) {
-        const course = academicDetails[courseId];
-        if (!course) return;
-
-        const artifactsHtml = course.artifacts.map((artifact, index) => {
-            const bulletsHtml = artifact.outcomes.map(o => `<li>${o}</li>`).join('');
-
-            const buttonsHtml = artifact.buttons.length
-                ? `<div class="pane-buttons" style="margin-top:0.75rem;">
-                    ${artifact.buttons.map(b =>
-                        `<a href="${b.url}" ${b.isExternal ? 'target="_blank" rel="noopener noreferrer"' : ''} class="pane-btn">↗ ${b.label}</a>`
-                    ).join('')}
-                   </div>`
-                : '';
-
-            const galleryHtml = artifact.gallery && artifact.gallery.length
-                ? `<div class="pane-section-title" style="margin-top:1rem;">Certificates &amp; Badges</div>
-                   <div class="artifact-cert-gallery">
-                     ${artifact.gallery.map(item =>
-                         `<figure class="artifact-cert-figure">
-                            <img src="${item.src}" alt="${item.alt}" class="artifact-cert-img" data-lightbox-src="${item.src}" loading="lazy">
-                            <figcaption class="artifact-cert-caption">${item.caption}</figcaption>
-                          </figure>`
-                     ).join('')}
-                   </div>`
-                : '';
-
-            const videoHtml = artifact.videoEmbed
-                ? `<div class="pane-section-title" style="margin-top:1rem;">Demo Video</div>
-                   <div class="pane-media-video" style="margin-top:0.6rem;">
-                       <div class="pane-video-embed">
-                           <iframe src="${artifact.videoEmbed}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-                       </div>
-                   </div>`
-                : artifact.video
-                ? `<div class="pane-section-title" style="margin-top:1rem;">Demo Video</div>
-                   <div class="pane-media-video" style="margin-top:0.6rem;">
-                       <video class="pane-video" controls preload="metadata">
-                           <source src="${artifact.video}" type="video/mp4">
-                           Your browser does not support the video tag.
-                       </video>
-                   </div>`
-                : '';
-
-            return `
-                <div class="academic-artifact${index === 0 ? ' academic-artifact-open' : ''}" id="${artifact.id}">
-                    <button class="academic-artifact-toggle" aria-expanded="${index === 0 ? 'true' : 'false'}" aria-controls="${artifact.id}-body">
-                        <span class="artifact-label">${artifact.label}</span>
-                        <span class="artifact-toggle-title">${artifact.title}</span>
-                        <span class="artifact-chevron" aria-hidden="true">›</span>
-                    </button>
-                    <div class="academic-artifact-body" id="${artifact.id}-body"${index === 0 ? '' : ' hidden'}>
-                        <div class="pane-text">${artifact.description}</div>
-
-                        <div class="pane-section-title" style="margin-top:1rem;">Learning Outcomes Demonstrated</div>
-                        <ul class="pane-bullets" style="margin-top:0.5rem;">
-                            ${bulletsHtml}
-                        </ul>
-
-                        <div class="pane-section-title" style="margin-top:1rem;">Reflections</div>
-                        <p class="pane-text" style="margin-top:0.5rem; margin-bottom:0.5rem;">${artifact.reflection}</p>
-
-                        ${videoHtml}
-                        ${galleryHtml}
-                        ${buttonsHtml}
-                    </div>
-                </div>`;
-        }).join('');
-
-        const html = `
-            <div class="pane-header">
-                <div class="pane-course">${course.course}</div>
-                <h3 class="pane-title">${course.title}</h3>
-            </div>
-            <div class="academic-artifacts">
-                ${artifactsHtml}
-            </div>`;
-
-        setContent('academic-pane-content', html);
-        bindPaneGalleryLightbox('academic-pane-content');
-
-        // Wire up accordion toggles
-        const pane = document.getElementById('academic-pane-content');
-        if (!pane) return;
-        pane.querySelectorAll('.academic-artifact-toggle').forEach(btn => {
-            btn.addEventListener('click', () => {
-                const artifact = btn.closest('.academic-artifact');
-                const body = document.getElementById(btn.getAttribute('aria-controls'));
-                const isOpen = !artifact.classList.contains('academic-artifact-open');
-
-                // Collapse all
-                pane.querySelectorAll('.academic-artifact').forEach(a => {
-                    a.classList.remove('academic-artifact-open');
-                    a.querySelector('.academic-artifact-toggle').setAttribute('aria-expanded', 'false');
-                    const b = document.getElementById(
-                        a.querySelector('.academic-artifact-toggle').getAttribute('aria-controls')
-                    );
-                    if (b) b.hidden = true;
-                });
-
-                // Open the clicked one
-                if (isOpen) {
-                    artifact.classList.add('academic-artifact-open');
-                    btn.setAttribute('aria-expanded', 'true');
-                    if (body) body.hidden = false;
-                }
-            });
-        });
-    }
-
-    initShowcase('academic-showcase', renderAcademicPane, 'cpe-c405');
+    initShowcase('cert-showcase',       renderCertificationPane, 'claude-associate-foundations');
 
     // ─────────────────────────────────────────────
     // 5. Hero Flip Card
